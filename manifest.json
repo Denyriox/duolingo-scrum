@@ -1,0 +1,17 @@
+{
+  "name": "ScrumLingo — Los 3 Pilares de Scrum",
+  "short_name": "ScrumLingo",
+  "description": "Aprende los 3 Pilares de Scrum de forma interactiva",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#131F24",
+  "theme_color": "#131F24",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏗️</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
